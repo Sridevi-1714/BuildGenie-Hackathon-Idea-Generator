@@ -1,0 +1,8 @@
+bgi/
+__pycache__/
+*.pyc
+.env
+frontend/buildgenie-ui/node_modules/
+chroma_db/
+*.sqlite3
+.DS_Store
